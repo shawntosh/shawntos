@@ -3,8 +3,6 @@ love
 
 ## Website
 
-This repository is published with GitHub Pages. After the first deployment, visit:
+This repository includes a GitHub Actions workflow to publish the static site. To enable it, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. Then run **Deploy website to GitHub Pages** from the **Actions** tab.
 
-https://shawntosh.github.io/shawntos/
-
-The site is deployed automatically whenever changes are pushed to `main`. You can also start a deployment from the **Actions** tab with **Deploy website to GitHub Pages**.
+After the first successful deployment, visit https://shawntosh.github.io/shawntos/. Future changes pushed to `main` deploy automatically.
